@@ -1,0 +1,11 @@
+-- Create schema
+CREATE SCHEMA IF NOT EXISTS springtest;
+
+-- Users table
+CREATE TABLE IF NOT EXISTS springtest.student
+(
+    id BIGSERIAL PRIMARY KEY,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    name VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
